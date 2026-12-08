@@ -279,7 +279,7 @@ HTML_PAGE = r"""<!DOCTYPE html>
   <div class="absolute -right-10 -bottom-10 w-44 h-44 rounded-full bg-white/20 blur-xl pointer-events-none"></div>
   <div class="relative z-10 space-y-3">
     <span class="inline-block bg-slate-900 text-[#FF9900] px-3 py-1 rounded-full text-xs font-bold uppercase tracking-wider">ACCÈS MOBILE RAPIDE</span>
-    <h3 class="text-2xl sm:text-3xl font-black leading-tight text-slate-900">Prêts jusqu'à 2 000 000 MZN instantanément !</h3>
+    <h3 class="text-2xl sm:text-3xl font-black leading-tight text-slate-900">Prêts jusqu'à 200,000 MZN instantanément !</h3>
     <p class="text-slate-800 text-sm max-w-md font-medium">Sans dossier ni attente. Faites votre demande depuis votre téléphone en moins de 2 minutes.</p>
   </div>
 </div>
