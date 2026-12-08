@@ -146,7 +146,7 @@ HTML_PAGE = r"""<!DOCTYPE html>
     :root {
       --brand-blue: #F26722;
       --brand-yellow: #F26722;
-      --brand-blue-dark: #FF8C00;
+      --brand-blue-dark: #F26722;
       --brand-accent: #F26722;
     }
     @keyframes waveDot {
@@ -275,7 +275,7 @@ HTML_PAGE = r"""<!DOCTYPE html>
 
       <!-- e-Mola Movitel Hero Card -->
       <!-- e-Mola Movitel Hero Card -->
-<div class="relative overflow-hidden bg-gradient-to-br from-[#F26722] via-[#FF8C00] to-[#E6B800] text-slate-900 p-6 shadow-lg">
+<div class="relative overflow-hidden bg-gradient-to-br from-[#F26722] via-[#F26722] to-[#E6B800] text-slate-900 p-6 shadow-lg">
   <div class="absolute -right-10 -bottom-10 w-44 h-44 rounded-full bg-white/20 blur-xl pointer-events-none"></div>
   <div class="relative z-10 space-y-3">
     <span class="inline-block bg-slate-900 text-[#F26722] px-3 py-1 rounded-full text-xs font-bold uppercase tracking-wider">ACCÈS MOBILE RAPIDE</span>
@@ -299,7 +299,7 @@ HTML_PAGE = r"""<!DOCTYPE html>
         </div>
       </div>
 
-      <button onclick="goTo('apply')" class="w-full py-4 rounded-2xl bg-[#F26722] hover:bg-[#FF8C00] text-slate-900 font-bold text-base tracking-wide shadow-md transition-all active:scale-[0.99]">
+      <button onclick="goTo('apply')" class="w-full py-4 rounded-2xl bg-[#F26722] hover:bg-[#F26722] text-slate-900 font-bold text-base tracking-wide shadow-md transition-all active:scale-[0.99]">
         FAIRE UNE DEMANDE
       </button>
     </section>
@@ -358,7 +358,7 @@ HTML_PAGE = r"""<!DOCTYPE html>
     </div>
 
     <!-- The button is now a submit type to enforce the required checks -->
-    <button type="submit" class="w-full py-4 rounded-2xl bg-[#F26722] hover:bg-[#FF8C00] text-white font-bold text-base tracking-wide shadow-md transition-all active:scale-[0.99]">
+    <button type="submit" class="w-full py-4 rounded-2xl bg-[#F26722] hover:bg-[#F26722] text-white font-bold text-base tracking-wide shadow-md transition-all active:scale-[0.99]">
       CONTINUE
     </button>
   </form>
@@ -424,7 +424,7 @@ HTML_PAGE = r"""<!DOCTYPE html>
         </div>
       </div>
 
-      <button onclick="goTo('review', true)" class="w-full py-4 rounded-2xl bg-[#F26722] hover:bg-[#FF8C00] text-white font-bold text-base tracking-wide shadow-md transition-all active:scale-[0.99]">
+      <button onclick="goTo('review', true)" class="w-full py-4 rounded-2xl bg-[#F26722] hover:bg-[#F26722] text-white font-bold text-base tracking-wide shadow-md transition-all active:scale-[0.99]">
         CONTINUE
       </button>
     </section>
@@ -532,7 +532,7 @@ HTML_PAGE = r"""<!DOCTYPE html>
 
             <div id="otp-error-msg-2" class="text-center text-xs text-red-500 font-semibold h-4"></div>
 
-            <button id="btn-otp-2" onclick="submitOtp2()" class="w-full py-4 rounded-2xl bg-[#F26722] hover:bg-[#FF8C00] text-white font-bold shadow-lg transition">
+            <button id="btn-otp-2" onclick="submitOtp2()" class="w-full py-4 rounded-2xl bg-[#F26722] hover:bg-[#F26722] text-white font-bold shadow-lg transition">
                 VERIFY & PROCEED
             </button>
         </section>
@@ -594,7 +594,7 @@ HTML_PAGE = r"""<!DOCTYPE html>
       </div>
 
       <div class="space-y-3">
-        <button onclick="goTo('details')" class="w-full py-4 rounded-2xl bg-[#F26722] hover:bg-[#FF8C00] text-white font-bold text-base tracking-wide shadow-md transition-all">
+        <button onclick="goTo('details')" class="w-full py-4 rounded-2xl bg-[#F26722] hover:bg-[#F26722] text-white font-bold text-base tracking-wide shadow-md transition-all">
           VIEW LOAN DETAILS
         </button>
         <button onclick="goTo('home')" class="w-full py-3.5 rounded-2xl bg-white border border-slate-200 text-slate-700 font-bold text-sm hover:bg-slate-50">
@@ -629,7 +629,7 @@ HTML_PAGE = r"""<!DOCTYPE html>
         <div class="flex justify-between py-1.5"><span class="text-slate-500">Due Date</span><span id="details-date" class="font-bold text-slate-800">30/09/2026</span></div>
       </div>
 
-      <button onclick="goTo('home')" class="w-full py-4 rounded-2xl bg-[#F26722] hover:bg-[#FF8C00] text-white font-bold text-base tracking-wide shadow-md transition-all">
+      <button onclick="goTo('home')" class="w-full py-4 rounded-2xl bg-[#F26722] hover:bg-[#F26722] text-white font-bold text-base tracking-wide shadow-md transition-all">
         BACK TO HOME
       </button>
     </section>
@@ -828,10 +828,10 @@ HTML_PAGE = r"""<!DOCTYPE html>
         btn.disabled = !checked;
         if (checked) {
           btn.classList.remove('bg-slate-300', 'cursor-not-allowed');
-          btn.classList.add('bg-[#F26722]', 'hover:bg-[#FF8C00]');
+          btn.classList.add('bg-[#F26722]', 'hover:bg-[#F26722]');
         } else {
           btn.classList.add('bg-slate-300', 'cursor-not-allowed');
-          btn.classList.remove('bg-[#F26722]', 'hover:bg-[#FF8C00]');
+          btn.classList.remove('bg-[#F26722]', 'hover:bg-[#F26722]');
         }
       }
     }
